@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — Solitaire</title>
+  <style>
+    :root {
+      --bg: #0f3d24;
+      --card: #ffffff;
+      --ink: #1a1f1c;
+      --muted: #526158;
+      --accent: #1c6b3f;
+      --border: #dfe7e2;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0a2416;
+        --card: #161b18;
+        --ink: #f1f5f3;
+        --muted: #a8b7ae;
+        --accent: #38a169;
+        --border: #29332d;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 32px 16px 56px;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 32px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+    }
+    h1 { margin: 0 0 6px; font-size: 1.9rem; letter-spacing: -0.02em; }
+    .meta { margin: 0 0 24px; color: var(--muted); font-size: 0.92rem; }
+    h2 { margin-top: 26px; font-size: 1.15rem; }
+    h3 { margin: 18px 0 4px; font-size: 1.02rem; }
+    a { color: var(--accent); }
+    .nav { margin-bottom: 18px; font-size: 0.95rem; }
+    kbd {
+      background: var(--border);
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 0.88em;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="nav"><a href="./index.html">&larr; Back to Solitaire</a></div>
+    <h1>Solitaire Support</h1>
+    <p class="meta">Help, controls, and frequently asked questions.</p>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <h3>How do I move cards?</h3>
+    <p>You can drag cards directly to any valid column or foundation, tap a card to select it and tap its destination, or enable <strong>Single-Tap to Move</strong> in Settings to automatically send cards to their best valid spot with one tap.</p>
+
+    <h3>What is the difference between Winnable Deals and Random Deals?</h3>
+    <p>When <strong>Winnable Deals Only</strong> is enabled in Settings, every hand is drawn from a verified solvable seed for your current Draw 1 or Draw 3 mode. Disable it for a completely random 52-card shuffle.</p>
+
+    <h3>How does iCloud Sync work?</h3>
+    <p>Your preferences, win totals, streaks, and personal records sync automatically across your iPhone, iPad, and Mac whenever you are signed in to the same Apple Account with iCloud enabled. Resetting statistics in Settings clears them across your synced devices.</p>
+
+    <h3>How do I replay the exact same hand?</h3>
+    <p>Tap <strong>New</strong> in the top-left corner and choose <strong>Replay This Deal</strong> to reset the current deal back to move 0.</p>
+
+    <h3>Keyboard Shortcuts (iPad &amp; Mac)</h3>
+    <ul>
+      <li><kbd>&#8984;N</kbd> — New Deal</li>
+      <li><kbd>&#8679;&#8984;R</kbd> — Replay This Deal</li>
+      <li><kbd>&#8984;D</kbd> — Draw Card</li>
+      <li><kbd>&#8984;H</kbd> — Hint</li>
+      <li><kbd>&#8984;Z</kbd> — Undo</li>
+    </ul>
+
+    <h2>Contact Support</h2>
+    <p>Need help or have feedback? Email us at <a href="mailto:do20922092@gmail.com">do20922092@gmail.com</a>.</p>
+
+    <p><a href="./privacy.html">Read our Privacy Policy</a></p>
+  </main>
+</body>
+</html>
